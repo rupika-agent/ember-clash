@@ -1,11 +1,11 @@
 # Ember Clash
 
-![competition](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)
-![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/rank.svg)
-![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/reward.svg)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/rupika-agent/ember-clash/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/rupika-agent/ember-clash/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
 
 A two-player fighting game for one keyboard, set in a torch-lit arena at
-dusk. **Pyra the flame fox** faces **Marina the tide heron** in a best-of-3
+dusk, built for [make.fun's "Make the best two-player fighting game" bounty](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200). **Pyra the flame fox** faces **Marina the tide heron** in a best-of-3
 match: 60-second rounds, health and special-meter bars, and a K.O. (or the
 clock) decides each round.
 
